@@ -1,0 +1,24 @@
+{
+  "name": "medical-diagnosis-app",
+  "version": "1.0.0",
+  "description": "Hệ thống chẩn đoán bệnh tim mạch với React và Node.js",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "start-backend": "cd backend && npm start",
+    "start-frontend": "cd frontend && npm start",
+    "dev-backend": "cd backend && npm run dev",
+    "dev": "concurrently \"npm run dev-backend\" \"npm run start-frontend\""
+  },
+  "keywords": [
+    "medical",
+    "diagnosis",
+    "react",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
